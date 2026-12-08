@@ -36,13 +36,14 @@ export default function PortfolioPage() {
                 <Link key={p.slug} href={`/portfolio/${p.slug}`} className="port-card" style={{ textDecoration: "none" }}>
                   {/* Image */}
                   <div className="port-img">
-                    <div className="port-img-placeholder" style={{ background: `linear-gradient(135deg, ${p.accentColor}40, ${p.accentColor}18)` }}>
-                      <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 10, opacity: 0.45, letterSpacing: "0.1em", textTransform: "uppercase" }}>{p.slug}/1.jpg</span>
-                    </div>
-                    {/* Actual image — will render if file exists */}
-                    <img src={`/portfolio/${p.slug}/1.jpg`} alt={p.name}
-                      style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }}
-                    />
+                    <div className="port-img-placeholder" style={{ background: `linear-gradient(135deg, ${p.accentColor}40, ${p.accentColor}18)` }} />
+                    {p.images && p.images.length > 0 && (
+                      <img
+                        src={`/portfolio/${p.slug}/${p.images[0]}`}
+                        alt={p.name}
+                        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }}
+                      />
+                    )}
                     {/* Index */}
                     <span style={{
                       position: "absolute", top: 14, left: 14, zIndex: 2,

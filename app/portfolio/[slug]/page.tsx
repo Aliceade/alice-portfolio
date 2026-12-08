@@ -536,18 +536,18 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <div className="wrap">
               {p.images.length === 1 ? (
                 /* Single image — full width */
-                <div style={{ borderRadius: 14, overflow: "hidden", maxHeight: 520, background: `linear-gradient(135deg, ${p.accentColor}35, ${p.accentColor}15)` }}>
+                <div style={{ borderRadius: 14, overflow: "hidden", maxHeight: 560, background: `linear-gradient(135deg, ${p.accentColor}35, ${p.accentColor}15)` }}>
                   <img src={`/portfolio/${p.slug}/${p.images[0]}`} alt={`${p.name} — key visual`} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
                 </div>
               ) : (
-                /* Multi-image grid */
-                <div className="gallery-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20 }}>
-                  <div style={{ gridColumn: "1 / -1", borderRadius: 14, overflow: "hidden", aspectRatio: "16/8", background: `linear-gradient(135deg, ${p.accentColor}35, ${p.accentColor}15)` }}>
-                    <img src={`/portfolio/${p.slug}/${p.images[0]}`} alt={`${p.name} screenshot 1`} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }} />
+                /* Multi-image: first image full-width, then each extra image stacked full-width below */
+                <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
+                  <div style={{ borderRadius: 14, overflow: "hidden", maxHeight: 560, background: `linear-gradient(135deg, ${p.accentColor}35, ${p.accentColor}15)` }}>
+                    <img src={`/portfolio/${p.slug}/${p.images[0]}`} alt={`${p.name} — key visual`} style={{ width: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
                   </div>
                   {p.images.slice(1).map((img, n) => (
-                    <div key={n} style={{ borderRadius: 14, overflow: "hidden", aspectRatio: "4/3", background: `linear-gradient(135deg, ${p.accentColor}25, ${p.accentColor}10)` }}>
-                      <img src={`/portfolio/${p.slug}/${img}`} alt={`${p.name} screenshot ${n + 2}`} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }} />
+                    <div key={n} style={{ borderRadius: 14, overflow: "hidden", background: `linear-gradient(135deg, ${p.accentColor}20, ${p.accentColor}08)` }}>
+                      <img src={`/portfolio/${p.slug}/${img}`} alt={`${p.name} — visual ${n + 2}`} style={{ width: "100%", objectFit: "contain", display: "block" }} />
                     </div>
                   ))}
                 </div>

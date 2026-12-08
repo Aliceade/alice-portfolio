@@ -388,7 +388,7 @@ export const projects: Project[] = [
     ],
     skills: ["Product Strategy", "User Research", "B2B SaaS", "Roadmapping", "Metrics Design", "Feature Scoping"],
     stack: ["Figma", "Notion", "Miro", "Slack API", "Microsoft Teams API"],
-    images: ["1.png", "2.png", "3.png"],
+    images: ["1.png", "2.png"],
     accentColor: "#ffbba6",
     index: "09",
     pm: {
