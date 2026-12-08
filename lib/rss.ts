@@ -13,8 +13,8 @@ export async function fetchSubstackFeed(feedUrl: string, limit = 2): Promise<Blo
   // Try the given URL first, then fall back to the canonical /feed path
   const urls = [
     feedUrl,
+    "https://alicearimoro.substack.com/feed",
     "https://untraditionalbos.substack.com/feed",
-    "https://substack.com/@untraditionalbos/feed",
   ].filter((u, i, a) => a.indexOf(u) === i); // deduplicate
 
   for (const url of urls) {

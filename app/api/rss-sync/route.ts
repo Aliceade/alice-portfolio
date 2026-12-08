@@ -26,7 +26,7 @@ export async function GET(req: NextRequest) {
 
   const feedUrl =
     process.env.SUBSTACK_RSS_URL ||
-    "https://untraditionalbos.substack.com/feed";
+    "https://alicearimoro.substack.com/feed";
 
   try {
     const posts = await fetchSubstackFeed(feedUrl);

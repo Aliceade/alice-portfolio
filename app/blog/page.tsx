@@ -19,7 +19,7 @@ export default async function BlogPage() {
   let error = false;
   try {
     posts = await fetchSubstackFeed(
-      process.env.SUBSTACK_RSS_URL || "https://untraditionalbos.substack.com/feed",
+      process.env.SUBSTACK_RSS_URL || "https://alicearimoro.substack.com/feed",
       20
     );
   } catch { error = true; }

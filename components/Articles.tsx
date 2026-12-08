@@ -74,7 +74,7 @@ export default async function Articles() {
   let posts: BlogPost[] = [];
   try {
     posts = await fetchSubstackFeed(
-      process.env.SUBSTACK_RSS_URL || "https://untraditionalbos.substack.com/feed", 2
+      process.env.SUBSTACK_RSS_URL || "https://alicearimoro.substack.com/feed", 2
     );
   } catch { /* degrade silently */ }
 
