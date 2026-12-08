@@ -537,13 +537,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               {p.images.length === 1 ? (
                 /* Single image — full width */
                 <div style={{ borderRadius: 14, overflow: "hidden", maxHeight: 560, background: `linear-gradient(135deg, ${p.accentColor}35, ${p.accentColor}15)` }}>
-                  <img src={`/portfolio/${p.slug}/${p.images[0]}`} alt={`${p.name} — key visual`} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                  <img src={`/portfolio/${p.slug}/${p.images[0]}`} alt={`${p.name} — key visual`} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: p.imagePosition ?? "top", display: "block" }} />
                 </div>
               ) : (
                 /* Multi-image: first image full-width, then each extra image stacked full-width below */
                 <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
                   <div style={{ borderRadius: 14, overflow: "hidden", maxHeight: 560, background: `linear-gradient(135deg, ${p.accentColor}35, ${p.accentColor}15)` }}>
-                    <img src={`/portfolio/${p.slug}/${p.images[0]}`} alt={`${p.name} — key visual`} style={{ width: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                    <img src={`/portfolio/${p.slug}/${p.images[0]}`} alt={`${p.name} — key visual`} style={{ width: "100%", objectFit: "cover", objectPosition: p.imagePosition ?? "top", display: "block" }} />
                   </div>
                   {p.images.slice(1).map((img, n) => (
                     <div key={n} style={{ borderRadius: 14, overflow: "hidden", background: `linear-gradient(135deg, ${p.accentColor}20, ${p.accentColor}08)` }}>

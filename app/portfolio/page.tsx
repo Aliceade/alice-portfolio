@@ -41,7 +41,7 @@ export default function PortfolioPage() {
                       <img
                         src={`/portfolio/${p.slug}/${p.images[0]}`}
                         alt={p.name}
-                        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }}
+                        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: p.imagePosition ?? "top" }}
                       />
                     )}
                     {/* Index */}

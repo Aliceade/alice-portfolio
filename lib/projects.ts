@@ -75,6 +75,7 @@ export interface Project {
   images: string[];   // filenames under /public/portfolio/<slug>/
   accentColor: string;
   index: string;
+  imagePosition?: string; // CSS object-position for the card thumbnail, e.g. "center 60%"
   pm?: PMCaseStudy;   // only present on PM/UX projects
 }
 
@@ -235,6 +236,7 @@ export const projects: Project[] = [
     images: ["1.png"],
     accentColor: "#ffbba6",
     index: "07",
+    imagePosition: "center 65%",
     pm: {
       role: "Program Manager & Instructor",
       industry: ["Community Platform", "EdTech"],
