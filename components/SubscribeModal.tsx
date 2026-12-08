@@ -32,7 +32,7 @@ export default function SubscribeModal({ open, onClose }: Props) {
         {/* Substack embed, transparent to match forest */}
         <div style={{ borderRadius: 8, overflow: "hidden", background: "rgba(255,247,232,0.08)", padding: "4px" }}>
           <iframe
-            src="https://untraditionalbos.substack.com/embed"
+            src="https://alicearimoro.substack.com/embed"
             width="100%"
             height="150"
             style={{ border: "none", background: "transparent", display: "block" }}

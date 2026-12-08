@@ -44,7 +44,7 @@ export default function Newsletter() {
             {/* Substack embed — styled to match forest bg */}
             <div style={{ borderRadius: 8, overflow: "hidden", background: "rgba(255,247,232,0.08)", padding: "4px" }}>
               <iframe
-                src="https://untraditionalbos.substack.com/embed"
+                src="https://alicearimoro.substack.com/embed"
                 width="480"
                 height="150"
                 style={{ border: "none", background: "transparent", display: "block", maxWidth: "100%", width: "100%" }}

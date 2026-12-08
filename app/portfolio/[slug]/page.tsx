@@ -80,13 +80,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <div className="gallery-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20 }}>
               {/* Image 1 — full width */}
               <div style={{ gridColumn: "1 / -1", borderRadius: 14, overflow: "hidden", aspectRatio: "16/8", background: `linear-gradient(135deg, ${p.accentColor}35, ${p.accentColor}15)`, position: "relative", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src={`/portfolio/${p.slug}/1.jpg`} alt={`${p.name} screenshot 1`} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }} />
+                <img src={`/portfolio/${p.slug}/${p.images[0]}`} alt={`${p.name} screenshot 1`} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }} />
                 <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 10, opacity: 0.3, letterSpacing: "0.1em", position: "relative", zIndex: 1 }}>{/*/portfolio/{p.slug}/1.jpg */}</span>
               </div>
               {/* Images 2 & 3 — side by side */}
-              {["2", "3"].map((n) => (
+              {[1, 2].map((n) => (
                 <div key={n} style={{ borderRadius: 14, overflow: "hidden", aspectRatio: "4/3", background: `linear-gradient(135deg, ${p.accentColor}25, ${p.accentColor}10)`, position: "relative", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                  <img src={`/portfolio/${p.slug}/${n}.jpg`} alt={`${p.name} screenshot ${n}`} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }} />
+                  <img src={`/portfolio/${p.slug}/${p.images[n]}`} alt={`${p.name} screenshot ${n + 1}`} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }} />
                   <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 10, opacity: 0.3, letterSpacing: "0.1em", position: "relative", zIndex: 1 }}>{/*/portfolio/{p.slug}/{n}.jpg */}</span>
                 </div>
               ))}
