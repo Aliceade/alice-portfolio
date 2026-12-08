@@ -74,7 +74,7 @@ export default function AboutPage() {
               Alice Arimoro
             </h1>
             <p style={{ fontSize: 17, color: "rgba(255,247,232,0.65)", maxWidth: 560, lineHeight: 1.75 }}>
-              Technical Product Manager. Full-Stack Developer. Co-Founder. Builder of systems that work.
+              Technical Product Manager, full-stack developer, and co-founder. Based in Ibadan, Nigeria.
             </p>
           </div>
         </section>
@@ -87,10 +87,10 @@ export default function AboutPage() {
                 <p className="label" style={{ marginBottom: 12 }}>The story</p>
                 <div className="accent-line" />
                 {[
-                  "I started with language. A B.A in English taught me that clarity is the highest form of intelligence — that every good idea needs to be communicable before it can be useful.",
-                  "Then I went back for the other half. An MSc in Computer Science because I kept hitting the wall between what I could imagine and what I could build. I didn't want to be the person in the room who couldn't touch the code.",
-                  "Now I sit at the intersection of both. I build systems for founders who need their ideas to actually work — not just look like they work. Products that convert, operations that scale, platforms that run without you babysitting them.",
-                  "I co-founded Jobapay to fix the trust and payment layer in the commercial cleaning industry. I run Inkio, a consultancy that builds digital infrastructure for serious business owners. And I write about all of it in Untraditional.",
+                  "I started with language. English Literature at the University of Ibadan, because I genuinely loved it — the way a well-constructed argument could change how you see something, the discipline of saying exactly what you mean.",
+                  "The computer science came later, out of frustration more than anything. I kept hitting the limit of what I could build without being able to write the code myself. So I went back and got the MSc. I wanted to be able to work all the way through a problem, not hand it off when it got technical.",
+                  "Now I work across both. I run Inkio, a consultancy helping business owners build the digital infrastructure behind their products — course platforms, automation systems, e-commerce. I'm also co-founding Jobapay, a B2B platform for the commercial cleaning industry.",
+                  "I write about all of it in Untraditional — the parts of building a company that don't usually make it into the highlight reel.",
                 ].map((p, i) => (
                   <p key={i} style={{ fontSize: 16, lineHeight: 1.85, color: "var(--fm)", marginBottom: 18 }}>{p}</p>
                 ))}

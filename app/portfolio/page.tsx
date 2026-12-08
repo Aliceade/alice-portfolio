@@ -20,11 +20,10 @@ export default function PortfolioPage() {
             <p className="label" style={{ color: "var(--coral)" }}>Selected Work</p>
             <div style={{ width: 36, height: 3, background: "var(--cv)", borderRadius: 2, margin: "12px 0 24px" }} />
             <h1 className="f-serif" style={{ fontSize: "clamp(2.8rem,5.5vw,5rem)", color: "var(--bg)", lineHeight: 1.05, fontWeight: 500, maxWidth: 640 }}>
-              Systems built to perform,<br />
-              <em style={{ color: "var(--coral)" }}>not just to look good.</em>
+              Selected work
             </h1>
             <p style={{ fontSize: 16, color: "rgba(255,247,232,0.6)", maxWidth: 500, lineHeight: 1.75, marginTop: 20 }}>
-              From revenue funnels to e-commerce infrastructure — each project started with a problem and ended with a working system.
+              Products, platforms, and infrastructure builds — across e-commerce, fintech, edtech, and community platforms.
             </p>
           </div>
         </section>

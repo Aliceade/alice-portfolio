@@ -44,15 +44,14 @@ export default function About() {
             <p className="label reveal reveal-d1">About</p>
             <div className="accent-line reveal reveal-d2" />
             <h2 className="f-serif reveal reveal-d2" style={{ fontSize: "clamp(2rem,4vw,3rem)", lineHeight: 1.2, fontWeight: 500, marginBottom: 32 }}>
-              A B.A in English.<br />
-              An MSc in Computer Science.<br />
-              <em style={{ color: "var(--cd)" }}>Make that make sense.</em>
+              Founder. Developer.<br />
+              <em style={{ color: "var(--cd)" }}>Product Manager.</em>
             </h2>
 
             {[
-              "I've always been drawn to the space where language and logic intersect. A business model is really just a story with a revenue line — and good operations read like good prose: clean, no filler, nothing wasted.",
-              <>I run <a href="https://inkioweb.com" target="_blank" rel="noopener noreferrer" style={{ color: "var(--forest)", textDecorationColor: "var(--cv)" }}>Inkio</a> — a creative consultancy building digital systems for founders and brands. I&apos;m also co-founding <a href="https://jobapay.ai" target="_blank" rel="noopener noreferrer" style={{ color: "var(--forest)", textDecorationColor: "var(--cv)" }}>Jobapay</a>, a B2B tech platform for the commercial cleaning industry.</>,
-              <>I&apos;m a member of <a href="https://www.herdacity.com" target="_blank" rel="noopener noreferrer" style={{ color: "var(--forest)", textDecorationColor: "var(--cv)" }}>HERdacity</a> — a community for ambitious women building on their own terms.</>,
+              "My path hasn't been straight — B.A in English, then an MSc in Computer Science, then building companies. But there's a thread through all of it: I'm drawn to problems that sit at the edge of language and logic, where the idea and the system have to meet.",
+              <>I run <a href="https://inkioweb.com" target="_blank" rel="noopener noreferrer" style={{ color: "var(--forest)", textDecorationColor: "var(--cv)" }}>Inkio</a>, a consultancy that builds digital infrastructure for business owners. I&apos;m also co-founding <a href="https://jobapay.ai" target="_blank" rel="noopener noreferrer" style={{ color: "var(--forest)", textDecorationColor: "var(--cv)" }}>Jobapay</a> — a B2B platform fixing the trust and payment layer in the commercial cleaning industry.</>,
+              <>Outside work, I&apos;m part of <a href="https://www.herdacity.com" target="_blank" rel="noopener noreferrer" style={{ color: "var(--forest)", textDecorationColor: "var(--cv)" }}>HERdacity</a>, a network for women building in tech, and I write about the messy reality of startups in my newsletter, Untraditional.</>,
             ].map((p, i) => (
               <p key={i} className={`reveal reveal-d${i + 3}`} style={{ fontSize: 16, lineHeight: 1.85, color: "var(--fm)", marginBottom: 18 }}>{p}</p>
             ))}

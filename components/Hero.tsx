@@ -19,11 +19,11 @@ export default function Hero() {
           </div>
 
           <h1 className="f-serif reveal reveal-d2" style={{ fontSize: "clamp(2.8rem, 5.5vw, 5.5rem)", lineHeight: 1.05, fontWeight: 500, marginBottom: 24 }}>
-            I build the{" "}<em style={{ color: "var(--cv)" }}>infrastructure</em>{" "}behind the idea.
+            I build the{" "}<em style={{ color: "var(--cv)" }}>systems</em>{" "}that make ideas work.
           </h1>
 
           <p className="reveal reveal-d3" style={{ fontSize: 17, lineHeight: 1.8, color: "var(--fm)", marginBottom: 36, maxWidth: 480 }}>
-            Most founders know what they want to build. Few know how to make the business actually work. I bridge the gap between code and commercial reality — from first invoice to scalable system.
+            Technical Product Manager and full-stack developer. I work with founders and business owners to turn good ideas into digital products that actually run — from architecture to automation.
           </p>
 
           <div className="reveal reveal-d4" style={{ display: "flex", flexWrap: "wrap", gap: 14, marginBottom: 48 }}>

@@ -10,13 +10,28 @@ export interface BlogPost {
 }
 
 export async function fetchSubstackFeed(feedUrl: string, limit = 2): Promise<BlogPost[]> {
-  const res = await fetch(feedUrl, {
-    next: { revalidate: 3600 },
-    headers: { "User-Agent": "AliceArimoro-Portfolio/1.0" },
-  });
-  if (!res.ok) throw new Error(`RSS fetch failed: ${res.status}`);
-  const xml = await res.text();
-  return parseRSS(xml, limit);
+  // Try the given URL first, then fall back to the canonical /feed path
+  const urls = [
+    feedUrl,
+    "https://untraditionalbos.substack.com/feed",
+    "https://substack.com/@untraditionalbos/feed",
+  ].filter((u, i, a) => a.indexOf(u) === i); // deduplicate
+
+  for (const url of urls) {
+    try {
+      const res = await fetch(url, {
+        next: { revalidate: 3600 },
+        headers: { "User-Agent": "AliceArimoro-Portfolio/1.0" },
+      });
+      if (!res.ok) continue;
+      const xml = await res.text();
+      const posts = parseRSS(xml, limit);
+      if (posts.length > 0) return posts;
+    } catch {
+      // try next URL
+    }
+  }
+  return [];
 }
 
 function parseRSS(xml: string, limit: number): BlogPost[] {

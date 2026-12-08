@@ -95,13 +95,24 @@ export default async function Articles() {
           </a>
         </div>
 
-        <div className="grid-2">
-          {[0, 1].map(i =>
-            posts[i]
-              ? <ArticleCard key={posts[i].id} post={posts[i]} index={i} />
-              : <EmptyCard key={i} index={i} />
-          )}
-        </div>
+          {posts.length === 0 ? (
+          <div style={{ textAlign: "center", padding: "48px 0" }}>
+            <p style={{ fontSize: 16, color: "var(--tm)", marginBottom: 20, lineHeight: 1.8 }}>
+              Essays published every Wednesday on Substack — on systems, operations, and what it actually takes to build.
+            </p>
+            <a href="https://untraditionalbos.substack.com/" target="_blank" rel="noopener noreferrer" className="btn-dark btn-sm">
+              Read on Substack →
+            </a>
+          </div>
+        ) : (
+          <div className="grid-2">
+            {[0, 1].map(i =>
+              posts[i]
+                ? <ArticleCard key={posts[i].id} post={posts[i]} index={i} />
+                : <EmptyCard key={i} index={i} />
+            )}
+          </div>
+        )}
       </div>
     </section>
   );
